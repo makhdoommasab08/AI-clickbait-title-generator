@@ -1,0 +1,59 @@
+/* FORCE WHITE LOGIN PAGE */
+body {
+    background: linear-gradient(135deg, #ffffff, #f4f6f8);
+    color: black;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* CENTER LOGIN */
+.login-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.login-card {
+    background: white;
+    padding: 45px;
+    border-radius: 25px;
+    width: 420px;
+    text-align: center;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.15);
+    transition: 0.3s ease;
+}
+
+.login-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 30px 80px rgba(0,0,0,0.2);
+}
+
+.login-card h2 {
+    color: #2979ff;
+}
+
+/* INPUTS */
+.stTextInput input {
+    border-radius: 15px;
+    padding: 14px;
+    border: 2px solid #2979ff;
+    transition: 0.3s;
+}
+
+.stTextInput input:focus {
+    box-shadow: 0 0 15px rgba(41,121,255,0.4);
+}
+
+/* BUTTON */
+.stButton>button {
+    width: 100%;
+    background: linear-gradient(90deg, #2979ff, #00c6ff);
+    border-radius: 18px;
+    padding: 14px;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.stButton>button:hover {
+    transform: scale(1.04);
+}
